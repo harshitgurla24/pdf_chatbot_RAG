@@ -1,0 +1,21 @@
+# Core LangChain
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-groq
+
+# Vector Store
+faiss-cpu
+
+# Embeddings
+sentence-transformers
+
+# PDF Loading
+pypdf
+
+# Web UI
+flask
+
+# Environment Variables
+python-dotenv
